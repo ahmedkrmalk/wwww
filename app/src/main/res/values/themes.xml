@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AlWardiyatPlus" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">#09161B</item>
+        <item name="android:statusBarColor">#09161B</item>
+        <item name="android:navigationBarColor">#09161B</item>
+        <item name="colorPrimary">#F0B429</item>
+        <item name="colorPrimaryDark">#09161B</item>
+        <item name="colorAccent">#43C696</item>
+    </style>
+</resources>
